@@ -1,0 +1,5 @@
+
+# This magic command MUST be on the first line
+
+streamlit
+google-generativeai
